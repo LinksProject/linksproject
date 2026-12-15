@@ -1,17 +1,13 @@
-# Hello!
-Welcome to README.md and LINKS Project Repository.
-Current Version of Links - GNU / LINKS 1.0
+# LINKS Linux
+Welcome to Links Linux Repository.
 
-### INSTRUCTIONS FOR COMPILING A LINKS 0.1: (THIS INSTRUCTION MAY BE DELETED IN README)
-1. Make Sure, you having installed packets: libisofs, libburn, readline, acl, zlib, and libisoburn
-2. Unpack the *.tar.gz file in your Linux System.
-3. Find a folder with sources and enter on it.
-4. Run a ISO compiling process in ../links-linux-0.1-sources/Base , with command bellow (JUST COPY THIS ALL OVER):
+LINKS Linux (Links Linux or GNU / LINKS) is Open-Source Distro, Based on the Linux kernel and GNU application packages. The distribution is designed to maximize the ease of use of GNU packages and the toolchain with minimal memory usage. Our goal is to get the most out of accessible and open source code.
 
-xorriso -as mkisofs -o links-linux-0.1.iso    -b isolinux/isolinux.bin -c isolinux/boot.cat    -no-emul-boot -boot-load-size 4 -boot-info-table    ./iso_root
+### Current Version of Links - GNU / LINKS 1.0
 
-5. Find a LINKS Linux ISO file. If you dont find it, make sure you installed all packets upper this text and try again.
-6. Enjoy The LINKS!
+You can check "Releases" for newest version of Distro.
+
+To obtain the source code for the distribution, you can contact us via email: support.xmeco@gmail.com; Or download the link for the release you need. If there's no link, please contact us.
 
 Please, subscribe to our Telegram Channel: @xmecorp
 if you have questions about LINKS Project and another questions, tell it to us: @xmeco
