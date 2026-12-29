@@ -1,7 +1,7 @@
 # LINKS Linux
 Welcome to Links Linux Repository.
 
-LINKS Linux (Links Linux or GNU / LINKS) is Open-Source Distro, Based on the Linux kernel and GNU application packages. The distribution is designed to maximize the ease of use of GNU packages and the toolchain with minimal memory usage. Our goal is to get the most out of accessible and open source code.
+LINKS Linux (Links Linux or LINKS | GNU / Linux) is Open-Source Distro, Based on the Linux kernel and GNU application packages. The distribution is designed to maximize the ease of use of GNU packages and the toolchain with minimal memory usage. Our goal is to get the most out of accessible and open source code.
 
 ### Current Version of Links - LINKS | GNU / Linux 1.0
 
